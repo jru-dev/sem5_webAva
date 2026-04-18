@@ -1,0 +1,57 @@
+{
+  "tickets": [
+    {
+      "id": "70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5",
+      "title": "Problema 1",
+      "description": "Ocurrió un error en el sistema",
+      "status": "asignado",
+      "priority": "medium",
+      "assignedUser": "juan"
+    },
+    {
+      "id": "95574922-ba44-4e30-857e-c1c68f37236a",
+      "title": "Prueba email",
+      "description": "Verificando envío",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "51e15a2d-e093-45ac-a653-ff12d81bb9b8",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5"
+    },
+    {
+      "id": "c3c61712-b81f-4e02-8c68-426f4e0ec3e6",
+      "type": "email",
+      "message": "El ticket 70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5 fue asignado a juan",
+      "status": "pending",
+      "ticketId": "70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5"
+    },
+    {
+      "id": "db5d4b62-2b1f-4cac-9ecf-bd8f16330a92",
+      "type": "push",
+      "message": "El ticket 70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5 cambió a asignado",
+      "status": "pending",
+      "ticketId": "70f1e7b2-bff3-45f5-9ea3-43e55bdfbdb5"
+    },
+    {
+      "id": "85161bd9-7795-4ca1-8f7f-0a388b08e1dc",
+      "type": "email",
+      "message": "Nuevo ticket creado: Bono  1",
+      "status": "pending",
+      "ticketId": "61d407c3-e9e1-4573-a230-940fe60e125f"
+    },
+    {
+      "id": "a3dc2eba-bce5-4f66-866d-5163500398d8",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba email",
+      "status": "pending",
+      "ticketId": "95574922-ba44-4e30-857e-c1c68f37236a"
+    }
+  ]
+}
