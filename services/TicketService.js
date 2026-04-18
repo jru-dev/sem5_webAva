@@ -40,9 +40,19 @@ class TicketService {
     return ticket;
   }
 
-  list() {
-    return this.repo.findAll();
-  }
+    list(page = 1, limit = 5) {
+    const data = this.repo.findAll();
+
+    const start = (page - 1) * limit;
+    const end = start + limit;
+
+    return {
+        total: data.length,
+        page,
+        limit,
+        data: data.slice(start, end)
+    };
+    }
 
   deleteTicket(id) {
     const deleted = this.repo.delete(id);

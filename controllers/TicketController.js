@@ -1,5 +1,7 @@
 const TicketService = require("../services/TicketService");
 const service = new TicketService();
+const NotificationService = require("../services/NotificationService");
+const notificationService = new NotificationService();
 
 exports.create = (req, res) => {
   const ticket = service.createTicket(req.body);
@@ -7,7 +9,11 @@ exports.create = (req, res) => {
 };
 
 exports.list = (req, res) => {
-  res.status(200).json(service.list());
+  const page = parseInt(req.query.page) || 1;
+  const limit = parseInt(req.query.limit) || 5;
+
+  const result = service.list(page, limit);
+  res.status(200).json(result);
 };
 
 exports.assign = (req, res) => {
@@ -31,6 +37,13 @@ exports.delete = (req, res) => {
     service.deleteTicket(req.params.id);
     res.json({ message: "Ticket eliminado correctamente" });
   } catch (err) {
-    res.status(404).json({ message: err.message });
+    next(err);
   }
 }
+
+exports.getNotifications = (req, res) => {
+  const { id } = req.params;
+  const notifications = notificationService.getByTicketId(id);
+
+  res.status(200).json(notifications);
+};

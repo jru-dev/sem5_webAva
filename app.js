@@ -2,6 +2,7 @@ const express = require("express");
 const app = express();
 const cors = require("cors");
 const morgan = require("morgan");
+const errorHandler = require("./middlewares/errorHandler");
 
 // Middleware
 app.use(express.json()); // Para leer JSON en las solicitudes
@@ -15,7 +16,7 @@ const notificationRoutes = require("./routes/notification_routes");
 //rutas bases
 app.use("/tickets", ticketRoutes);
 app.use("/notifications", notificationRoutes);
-
+app.use(errorHandler);
 
 
 // Mensaje de prueba en la raíz
@@ -27,3 +28,4 @@ const PORT = 3000;
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
+

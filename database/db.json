@@ -15,6 +15,38 @@
       "status": "nuevo",
       "priority": "medium",
       "assignedUser": null
+    },
+    {
+      "id": "5d418a6a-98f3-4525-80d1-0f9205013c32",
+      "title": "Ticket 6",
+      "description": "holamundo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "97d24bc0-3941-4836-a2e8-58c06ab7b869",
+      "title": "Ticket 4",
+      "description": "buenas",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "8abba9d1-7624-41e9-aa05-c0e2931c8f1d",
+      "title": "Ticket 23",
+      "description": "adios",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "63384885-3134-49fb-a718-9b34e6463d91",
+      "title": "Ticket 18",
+      "description": "entrada principal",
+      "status": "comprado",
+      "priority": "medium",
+      "assignedUser": "pepe"
     }
   ],
   "notifications": [
@@ -52,6 +84,48 @@
       "message": "Nuevo ticket creado: Prueba email",
       "status": "pending",
       "ticketId": "95574922-ba44-4e30-857e-c1c68f37236a"
+    },
+    {
+      "id": "8dd79a7a-fb35-4a69-84c7-ca0bcd37ada0",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket 6",
+      "status": "pending",
+      "ticketId": "5d418a6a-98f3-4525-80d1-0f9205013c32"
+    },
+    {
+      "id": "5794751f-ce61-485d-8db6-3f0b3654e321",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket 4",
+      "status": "pending",
+      "ticketId": "97d24bc0-3941-4836-a2e8-58c06ab7b869"
+    },
+    {
+      "id": "afd6de15-8cfe-48b8-95bc-59570f22b849",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket 23",
+      "status": "pending",
+      "ticketId": "8abba9d1-7624-41e9-aa05-c0e2931c8f1d"
+    },
+    {
+      "id": "0551d81b-d420-40ee-9df5-47afb84c57c7",
+      "type": "email",
+      "message": "Nuevo ticket creado: Ticket 18",
+      "status": "pending",
+      "ticketId": "63384885-3134-49fb-a718-9b34e6463d91"
+    },
+    {
+      "id": "83c37ee5-68ba-43cd-98ee-b199ea00df62",
+      "type": "email",
+      "message": "El ticket 63384885-3134-49fb-a718-9b34e6463d91 fue asignado a pepe",
+      "status": "pending",
+      "ticketId": "63384885-3134-49fb-a718-9b34e6463d91"
+    },
+    {
+      "id": "a7c08967-a888-4a6c-81f3-db5a308b2152",
+      "type": "push",
+      "message": "El ticket 63384885-3134-49fb-a718-9b34e6463d91 cambió a comprado",
+      "status": "pending",
+      "ticketId": "63384885-3134-49fb-a718-9b34e6463d91"
     }
   ]
 }
